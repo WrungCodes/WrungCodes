@@ -20,9 +20,8 @@ Mostly Go and TypeScript. Toronto.
 
 **Bitvavo, Binance, LATOKEN, Patricia.** Exchange and wallet infrastructure: reorg-safe indexers, exactly-once event processing with the Outbox pattern, multi-chain deposits and withdrawals across Solana, EVM chains, Bitcoin, NEAR, Cardano and others, fiat-to-crypto rails, and a wallet built from scratch to 600,000+ users. That code is private.
 
-## Side projects
+## Side project
 
-- [flutechain](https://github.com/WrungCodes/flutechain): an EVM-compatible blockchain in Go, built to understand one end to end.
-- [crypto-blockchain-provider](https://github.com/WrungCodes/crypto-blockchain-provider): one interface for sending, balances and address generation across BTC, ETH, ERC-20 and Helium.
+[crypto-blockchain-provider](https://github.com/WrungCodes/crypto-blockchain-provider): one interface for sending, balances and address generation across BTC, ETH, ERC-20 and Helium.
 
 [danielfayemi.com](https://danielfayemi.com) · [LinkedIn](https://www.linkedin.com/in/danielfayemi)
