@@ -69,8 +69,3 @@ I build the parts of crypto and payment systems users never see but feel immedia
 | 2022 → 2023 | Binance | Senior Software Engineer, Team Lead |
 | 2021 → 2022 | LATOKEN | Blockchain Integration Lead, contract |
 | 2018 → 2021 | Patricia | Founding Engineer, Team Lead |
-
-## Writing
-
-- Turning Nosana's node into a persistent execution engine · *forthcoming*
-- How we cut on-chain view size by 75% · *forthcoming*
