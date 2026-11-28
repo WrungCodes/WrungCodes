@@ -61,7 +61,7 @@ I build the parts of crypto and payment systems users never see but feel immedia
 
 ## Timeline
 
-| | | |
+| When | Where | Role |
 |---|---|---|
 | **2025 → now** | Source Network | Senior Software Engineer, Team Lead |
 | 2024 → 2025 | Nosana | Senior Software Engineer, contract |
