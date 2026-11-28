@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Daniel Fayemi. Infrastructure that money and blockchain data move through.">
+  <rect width="1200" height="320" fill="#f6f3ec"/>
+  <rect x="0.5" y="0.5" width="1199" height="319" fill="none" stroke="#d6d3d1"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#57534e" font-size="15">
+    <text x="56" y="62">RFC DF-0001</text>
+    <text x="56" y="84">Status: Running in production</text>
+    <text x="1144" y="62" text-anchor="end">D. Fayemi</text>
+    <text x="1144" y="84" text-anchor="end">Source Network · Toronto</text>
+  </g>
+  <line x1="56" y1="108" x2="1144" y2="108" stroke="#d6d3d1"/>
+  <text x="56" y="178" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="46" font-weight="700" fill="#1c1917">Daniel Fayemi</text>
+  <text x="56" y="226" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#1c1917">Infrastructure that money and blockchain data move through.</text>
+  <text x="56" y="272" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#9a3412">Senior backend engineer · team lead · Go · TypeScript</text>
+</svg>

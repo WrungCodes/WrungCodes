@@ -1,27 +1,76 @@
-# Daniel Fayemi
+<p align="center">
+  <img src="./banner.svg" alt="Daniel Fayemi. Infrastructure that money and blockchain data move through." width="100%">
+</p>
 
-Backend engineer. I build the infrastructure that money and blockchain data move through: indexers, node runtimes, wallets, and deposit and withdrawal systems that have to stay correct when chains reorg, nodes fail, or events arrive twice.
+<p align="center">
+  <a href="https://danielfayemi.com"><img src="https://img.shields.io/badge/Website-danielfayemi.com-1c1917?style=flat-square" alt="Website"></a>
+  <a href="https://www.linkedin.com/in/danielfayemi"><img src="https://img.shields.io/badge/LinkedIn-danielfayemi-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:danieltosinfayemi@gmail.com"><img src="https://img.shields.io/badge/Email-danieltosinfayemi%40gmail.com-9a3412?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
-Mostly Go and TypeScript. Toronto.
+I build the parts of crypto and payment systems users never see but feel immediately when they break: indexers, chains, node runtimes, wallets, and deposit and withdrawal flows that stay correct when chains reorg, nodes fail, or events arrive twice.
 
-## Now
+**Now:** team lead on [Shinzo Network](https://github.com/shinzonetwork) at Source Network, a decentralized indexing network where validators index chain data as it is produced and hosts serve it with proofs back to the chain.
 
-**[Shinzo Network](https://github.com/shinzonetwork) at Source Network.** Shinzo is a decentralized indexing network: validators index chain data as it is produced, and hosts serve it with proofs back to the chain. I'm a team lead and have worked across most of the stack:
+## Featured work
 
-- [ShinzoHub](https://github.com/shinzonetwork/shinzohub), the Cosmos SDK chain that coordinates the network: set up the chain, enabled the EVM, built precompiles, IBC and ICA messaging with SourceHub, the view and pool registries, and settlements. Go.
-- [ViewBundle](https://github.com/shinzonetwork/viewbundle-go): designed the wire format for deploying views on-chain (ordered WASM packing, zstd, size-capped decompression) and wrote the Go and TypeScript libraries. Cut a 4.37 MB view to 1.10 MB.
-- [Host client](https://github.com/shinzonetwork/shinzo-host-client): planned and building the new foundation: CLI, config, HTTP server, DefraDB lifecycle, operator keys. Go.
-- [View creator](https://github.com/shinzonetwork/shinzo-view-creator), the CLI developers use to define, validate, bundle and deploy views. Go.
-- Indexer attestation in the [outpost contract](https://github.com/shinzonetwork/shinzo-outpost-contract) (Solidity) and WASM data transforms in [wasm-bucket](https://github.com/shinzonetwork/wasm-bucket) (Rust).
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>ViewBundle</h3>
+      <p>Wire format for deploying views on-chain: ordered WASM packing, zstd compression, size-capped decompression, header edits without touching the payload.</p>
+      <p><b>4.37 MB → 1.10 MB</b> per view. Go and TypeScript libraries.</p>
+      <p><code>Go</code> <code>TypeScript</code> <code>zstd</code> · <a href="https://github.com/shinzonetwork/viewbundle-go">verify →</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>ShinzoHub</h3>
+      <p>The Cosmos SDK chain that coordinates the network: EVM precompiles, IBC and Interchain Accounts messaging to SourceHub, view and pool registries, settlements.</p>
+      <p><code>Go</code> <code>Cosmos SDK</code> <code>EVM</code> · <a href="https://github.com/shinzonetwork/shinzohub">verify →</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Nosana node engine</h3>
+      <p>Rebuilt a decentralized GPU node from a one-job runner into a persistent execution engine for AI inference: dependency-ordered operation groups, per-operation start, stop and restart, cancellation, live logs.</p>
+      <p><code>TypeScript</code> <code>Solana</code> <code>Docker</code> · <a href="https://github.com/nosana-ci/nosana-cli/commits?author=WrungCodes">verify →</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Shinzo host client</h3>
+      <p>Planned and building the new foundation of the gateway between applications and the network: CLI, configuration, HTTP server, DefraDB lifecycle, operator key derivation.</p>
+      <p><code>Go</code> <code>DefraDB</code> <code>libp2p</code> · <a href="https://github.com/shinzonetwork/shinzo-host-client">verify →</a></p>
+    </td>
+  </tr>
+</table>
 
-## Before
+**Before that, private code:** reorg-safe indexers and exactly-once event processing at Bitvavo, Cashlink fiat rails at Binance, a scaffolding tool at LATOKEN that cut chain integrations from 2 months to 1 week, and a wallet built from scratch to 600,000+ users at Patricia.
 
-**[Nosana](https://github.com/nosana-ci/nosana-cli)**, decentralized GPU network on Solana. Rebuilt the node from a one-job runner into a persistent execution engine for AI inference: multi-operation jobs run in dependency-ordered groups, per-operation start, stop and restart, cancellation, log streaming. [My commits](https://github.com/nosana-ci/nosana-cli/commits?author=WrungCodes).
+## Stack
 
-**Bitvavo, Binance, LATOKEN, Patricia.** Exchange and wallet infrastructure: reorg-safe indexers, exactly-once event processing with the Outbox pattern, multi-chain deposits and withdrawals across Solana, EVM chains, Bitcoin, NEAR, Cardano and others, fiat-to-crypto rails, and a wallet built from scratch to 600,000+ users. That code is private.
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white)
+![Cosmos SDK](https://img.shields.io/badge/Cosmos_SDK-2E3148?style=flat-square)
+![Solana](https://img.shields.io/badge/Solana-9945FF?style=flat-square&logo=solana&logoColor=white)
+![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=flat-square&logo=ethereum&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
-## Side project
+## Timeline
 
-[crypto-blockchain-provider](https://github.com/WrungCodes/crypto-blockchain-provider): one interface for sending, balances and address generation across BTC, ETH, ERC-20 and Helium.
+| | | |
+|---|---|---|
+| **2025 → now** | Source Network | Senior Software Engineer, Team Lead |
+| 2024 → 2025 | Nosana | Senior Software Engineer, contract |
+| 2023 → 2024 | Bitvavo | Senior Software Engineer |
+| 2022 → 2023 | Binance | Senior Software Engineer, Team Lead |
+| 2021 → 2022 | LATOKEN | Blockchain Integration Lead, contract |
+| 2018 → 2021 | Patricia | Founding Engineer, Team Lead |
 
-[danielfayemi.com](https://danielfayemi.com) · [LinkedIn](https://www.linkedin.com/in/danielfayemi)
+## Writing
+
+- Turning Nosana's node into a persistent execution engine · *forthcoming*
+- How we cut on-chain view size by 75% · *forthcoming*
