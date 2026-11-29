@@ -32,7 +32,7 @@ I build the parts of crypto and payment systems users never see but feel immedia
     <td width="50%" valign="top">
       <h3>Nosana node engine</h3>
       <p>Rebuilt a decentralized GPU node from a one-job runner into a persistent execution engine for AI inference: dependency-ordered operation groups, per-operation start, stop and restart, cancellation, live logs.</p>
-      <p><code>TypeScript</code> <code>Solana</code> <code>Docker</code> · <a href="https://github.com/nosana-ci/nosana-cli/commits?author=WrungCodes">verify →</a></p>
+      <p><code>TypeScript</code> <code>Solana</code> <code>Docker</code> · <a href="https://github.com/nosana-ci/nosana-cli">verify →</a></p>
     </td>
     <td width="50%" valign="top">
       <h3>Shinzo host client</h3>
