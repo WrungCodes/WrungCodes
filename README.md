@@ -17,10 +17,10 @@ I build the parts of crypto and payment systems users never see but feel immedia
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>ViewBundle</h3>
-      <p>Wire format for deploying views on-chain: ordered WASM packing, zstd compression, size-capped decompression, header edits without touching the payload.</p>
-      <p><b>4.37 MB → 1.10 MB</b> per view. Go and TypeScript libraries.</p>
-      <p><code>Go</code> <code>TypeScript</code> <code>zstd</code> · <a href="https://github.com/shinzonetwork/viewbundle-go">verify →</a></p>
+      <h3>View Creator + ViewBundle</h3>
+      <p>The CLI developers use to define, validate, bundle and deploy views to Shinzo, built on ViewBundle, a wire format I designed for putting views on-chain: ordered WASM packing, zstd compression, size-capped decompression, header edits without touching the payload.</p>
+      <p><b>4.37 MB → 1.10 MB</b> per view. Libraries in <a href="https://github.com/shinzonetwork/viewbundle-go">Go</a> and <a href="https://github.com/shinzonetwork/viewbundle-js">TypeScript</a>.</p>
+      <p><code>Go</code> <code>TypeScript</code> <code>zstd</code> · <a href="https://github.com/shinzonetwork/shinzo-view-creator">verify →</a></p>
     </td>
     <td width="50%" valign="top">
       <h3>ShinzoHub</h3>
@@ -32,7 +32,7 @@ I build the parts of crypto and payment systems users never see but feel immedia
     <td width="50%" valign="top">
       <h3>Nosana node engine</h3>
       <p>Rebuilt a decentralized GPU node from a one-job runner into a persistent execution engine for AI inference: dependency-ordered operation groups, per-operation start, stop and restart, cancellation, live logs.</p>
-      <p><code>TypeScript</code> <code>Solana</code> <code>Docker</code> · <a href="https://github.com/nosana-ci/nosana-cli">verify →</a></p>
+      <p><code>TypeScript</code> <code>Solana</code> <code>Docker</code> · <a href="https://github.com/nosana-ci/nosana-cli/commits?author=WrungCodes">verify →</a></p>
     </td>
     <td width="50%" valign="top">
       <h3>Shinzo host client</h3>
